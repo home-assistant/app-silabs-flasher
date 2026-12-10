@@ -25,3 +25,4 @@ schema:
 stage: experimental
 startup: once
 boot: manual
+supervisor_api_tcp: false
